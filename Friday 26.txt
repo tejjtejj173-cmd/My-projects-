@@ -1,0 +1,4 @@
+echo Name : G Teja
+From : Tirupathi
+Course : Data Science with AI
+Timings : 12 to 2:30
